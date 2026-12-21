@@ -1,0 +1,33 @@
+:root {
+  --fondo: #1b0b2e;
+  --tarjeta: #2d1248;
+  --rosa: #ff5fb0;
+  --claro: #ffe9f5;
+}
+
+body {
+  background-color: var(--fondo);
+  min-height: 100vh;
+}
+
+.global {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.card {
+  background-color: var(--tarjeta);
+  padding: 30px;
+  border-radius: 30px;
+}
+
+.titulo {
+  color: var(--claro);
+  font-size: 2rem;
+}
+
+.texto {
+  color: var(--rosa);
+  font-size: 1.5rem;
+}
