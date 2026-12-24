@@ -84,3 +84,20 @@ body {
   font-weight: bold;
   text-transform: uppercase;
 }
+
+.controles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.izqu,
+.medio,
+.dere {
+  color: var(--claro);
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
