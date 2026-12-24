@@ -60,12 +60,27 @@ body {
   border-radius: 50%;
   background-color: var(--fondo);
   animation: spin 6s linear infinite;
+  animation-play-state: paused;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .card:hover {
   transform: rotateY(15deg) rotatex(10deg);
   box-shadow: -20px 20px 30px rgba(217, 46, 131, 0.622);
+}
 
+.card:hover
+.disco {
+  animation-play-state: running;
 }
 
 .hueco {
@@ -100,4 +115,26 @@ body {
   display: flex;
   justify-content: center;
   cursor: pointer;
+  border: none;
+  background-color: transparent;
+}
+
+.izqu:hover,
+.dere:hover {
+  animation-name: pulse;
+}
+
+.medio {
+  padding: 10px;
+  background-color: var(--rosa);
+  border-radius: 50%;
+  transition: transform 0.4s cubic-bezier(0.34, 1.8, 0.64, 1);
+}
+
+.medio:hover {
+  transform: scale(1.5);
+}
+
+.medio:active {
+  transform: scale(0.7);
 }
