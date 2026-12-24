@@ -1,13 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Sedgwick+Ave&display=swap');
+
 :root {
   --fondo: #1b0b2e;
   --tarjeta: #2d1248;
   --rosa: #ff5fb0;
   --claro: #ffe9f5;
+  --fuente: "Sedgwick Ave", cursive;
 }
 
 body {
   background-color: var(--fondo);
   min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: var(--fuente);
 }
 
 .global {
@@ -15,12 +23,23 @@ body {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+  perspective: 1000px;
 }
+
 .card {
+  display: flex;
+  width: 320px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
   background-color: var(--tarjeta);
   padding: 30px;
   border-radius: 30px;
+  text-align: center;
+  transition: transform 0.3s cubic-bezier(0.3, 0.8, 0.3, 2.3);
+
 }
+
 
 .titulo {
   color: var(--claro);
@@ -30,4 +49,38 @@ body {
 .texto {
   color: var(--rosa);
   font-size: 1.5rem;
+}
+
+.disco {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background-color: var(--fondo);
+  animation: spin 6s linear infinite;
+}
+
+.card:hover {
+  transform: rotateY(15deg) rotatex(10deg);
+  box-shadow: -20px 20px 30px rgba(217, 46, 131, 0.622);
+
+}
+
+.hueco {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: var(--rosa);
+}
+
+.huecoTexto {
+  font-size: 1.5rem;
+  color: var(--claro);
+  font-weight: bold;
+  text-transform: uppercase;
 }
